@@ -1,0 +1,401 @@
+/* Home page  */
+@media (max-width: 1265px) {
+  #home-btn1 {
+    width: 15%;
+  }
+  #home-btn2 {
+    width: 15%;
+  }
+  #home-container {
+    padding-left: 7%;
+  }
+}
+@media (max-width: 1165px) {
+  #home-btn1 {
+    width: 18%;
+  }
+  #home-btn2 {
+    width: 18%;
+  }
+}
+@media (max-width: 1120px) {
+  /* #head-container{
+    display: flex;
+    flex-direction: column;
+} */
+  /* home parent */
+  #home-parent {
+    padding-top: 11%;
+  }
+  /* home section */
+  #home-container {
+    font-size: 30px;
+    padding-left: 6%;
+    /* padding-top: 11%; */
+  }
+  #img {
+    width: 480px;
+  }
+}
+
+@media (max-width: 1090px) {
+  #img {
+    width: 455px;
+  }
+  #home-container {
+    padding-left: 5%;
+  }
+  @media (max-width: 1000px) {
+    #img {
+      width: 435px;
+    }
+  }
+  @media (max-width: 950px) {
+    #home-btn1 {
+      width: 20%;
+    }
+    #home-btn2 {
+      width: 20%;
+    }
+  }
+}
+@media (max-width: 850px) {
+  #img {
+    width: 425px;
+  }
+  #home-container {
+    padding-left: 5%;
+  }
+  #home-btn1 {
+    width: 20%;
+  }
+  #home-btn2 {
+    width: 20%;
+  }
+}
+@media (max-width: 840px) {
+  #home-btn1 {
+    width: 25%;
+  }
+  #home-btn2 {
+    width: 25%;
+  }
+  #home-img>#img {
+    width: 415px;
+    height: 415px
+    ;
+  }
+  #home-container {
+    padding-left: 4%;
+  }
+}
+@media (max-width: 805px) {
+  #home-btn1 {
+    width: 25%;
+  }
+  #home-btn2 {
+    width: 25%;
+  }
+  #home-img>#img {
+    width: 405px;
+    height: 405px;
+  }
+}
+@media (max-width: 770px) {
+  #home-parent {
+    display: flex;
+    flex-direction: column-reverse;
+    align-content: center;
+    padding-top: 12%;
+  }
+  #home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 95%;
+    padding: 2.5%;
+    /* align-items: center; */
+    text-align: center;
+  }
+
+  #home-img {
+    width: 100%;
+  }
+  #home-img>#img {
+    width: 340px;
+    height: 340px;
+  }
+
+  #home-btn1 {
+    width: 100%;
+  }
+  #home-btn2 {
+    width: 100%;
+  }
+}
+@media (max-width: 750px) {
+  #home-img>#img {
+    width: 300px;
+    height: 300px;
+  }
+  #home-img {
+    padding-top: 3%;
+  }
+}
+@media (max-width: 660px) {
+  #home-img {
+    padding-top: 4%;
+  }
+}
+@media (max-width: 590px) {
+  #home-img {
+    padding-top: 4%;
+  }
+}
+@media (max-width: 570px) {
+  #home-img>#img {
+    width: 280px;
+    height: 280px;
+  }
+  #home-img {
+    padding-top: 5%;
+  }
+}
+@media (max-width: 540px) {
+  /* #img {
+    width: 280px;
+  } */
+  #home-img {
+    padding-top: 6%;
+  }
+}
+
+@media (max-width: 515px) {
+  #home-img {
+    padding-top: 7%;
+  }
+  #home-container {
+    font-size: 25px;
+  }
+  #para1 {
+    font-size: 15px;
+  }
+}
+@media (max-width: 480px) {
+  #home-img>#img {
+    width: 250px;
+    height: 250px;
+  }
+  #home-img {
+    padding-top: 8%;
+  }
+}
+@media (max-width: 430px) {
+ #home-img>#img {
+    width: 200px;
+    height: 200px;
+  }
+  #home-img {
+    padding-top: 10%;
+  }
+}
+@media (max-width: 390px) {
+  /* #img {
+    width: 200px;
+  } */
+  #home-container {
+    margin-top: 10%;
+  }
+  #home-img {
+    padding-top: 13%;
+  }
+}
+@media (max-width: 325px) {
+  /* #img {
+    width: 200px;
+  } */
+  #home-img {
+    padding-top: 18%;
+  }
+  #home-container {
+    font-size: 20px;
+    margin-top: 15%;
+  }
+  #para1 {
+    font-size: 11px;
+  }
+  #nav-container li a {
+    font-size: medium;
+  }
+}
+
+/* Education media */
+
+@media screen and (max-width: 600px) {
+  .timeline {
+    margin: 50px auto;
+  }
+  .timeline::after {
+    left: 31px;
+  }
+  .container {
+    width: 100%;
+    padding-left: 80px;
+    padding-right: 25px;
+  }
+  .text-box {
+    font-size: 13px;
+  }
+  .text-box small {
+    margin-bottom: 10px;
+  }
+  .right-container {
+    left: 0;
+  }
+  .left-container i,
+  .right-container i {
+    left: 18px;
+  }
+  .right-container-arrow,
+  .left-container-arrow {
+    border-right: 15px solid red;
+    border-left: 0;
+    left: -15px;
+  }
+}
+
+/* Services Section */
+@media (max-width: 1024px) {
+  #services-headings {
+    font-size: 22px;
+  }
+  #services-para {
+    font-size: large;
+    padding: 3%;
+  }
+}
+@media (max-width: 890px) {
+  #services-headings {
+    font-size: 20px;
+  }
+  #services-para {
+    font-size: medium;
+    padding: 3%;
+  }
+}
+
+@media (max-width: 790px) {
+  #services-headings {
+    font-size: 19px;
+  }
+  #services-para {
+    font-size: medium;
+    padding: 3%;
+  }
+}
+@media (max-width: 430px) {
+  .section-headings {
+    font-size: 40px;
+  }
+  #services-headings {
+    font-size: 14px;
+  }
+  #services-para {
+    font-size: 10px;
+    padding: 3%;
+  }
+}
+
+@media (max-width: 330px) {
+  #services-headings {
+    font-size: 12px;
+  }
+  #services-para {
+    font-size: 8px;
+    padding: 3%;
+  }
+}
+
+/* Card Section */
+@media (max-width: 900px) {
+  .card-container {
+    flex-wrap: wrap;
+  }
+}
+@media(max-width:340px){
+  #web-img{
+    width: 250px;
+  }
+}
+
+/* Testinomial Section */
+@media (max-width: 1480px) {
+}
+@media (max-width: 1110px) {
+  .testi-container {
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .testi-child {
+    padding: 10px;
+    margin: 15px;
+    width: 30%;
+  }
+  /* #testi-img {
+    width: 120px;
+  } */
+}
+@media (max-width: 810px) {
+  .testi-container {
+    flex-wrap: wrap;
+  }
+  #testi-img {
+    width: 100px;
+  }
+  #testi-child1 {
+    font-size: 8px;
+  }
+  .testi-child {
+    padding: 10px;
+    margin: 15px;
+    width: 50%;
+  }
+}
+@media (max-width: 690px) {
+  #testi-img {
+    width: 80px;
+  }
+}
+@media (max-width: 425px) {
+  .testi-child {
+    /* padding: 10px; */
+    margin: 15px;
+    width: 80%;
+  }
+}
+
+/* contact-Us */
+
+@media (max-width: 426px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15px;
+  }
+  .contact-parent1 .contact-parent2 {
+    width: 80%;
+    /* flex-direction: row; */
+    /* display: inline/; */
+  }
+  .contact-parent1 input {
+    width: 100%;
+  }
+  #contact-child1,
+  #contact-child2,
+  #contact-child3,
+  #contact-child4,
+  #contact-child5 {
+    width: 80vw !important;
+  }
+}
